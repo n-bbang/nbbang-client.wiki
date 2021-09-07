@@ -22,3 +22,9 @@ reviewer의 approve를 받은 이후 코드 작성자가 merge
 
 https://github.com/im-d-team/Dev-Docs/issues/11#6
 
+
+### 참고 링크
+1. PR 보내는 방법
+https://chanhuiseok.github.io/posts/git-3/
+
+
